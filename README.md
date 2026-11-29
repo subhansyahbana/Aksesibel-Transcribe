@@ -55,7 +55,7 @@ Tidak hanya suara, aplikasi ini juga mengenali dan mengekstrak berbagai format b
 
 ---
 
-## 👥 Tim Pengembang — Astra Tek
+## Tim Pengembang — Astra Tek
 
 Aplikasi ini dikembangkan dengan kolaborasi dan dedikasi penuh oleh tim **Astra Tek**:
 
@@ -82,7 +82,7 @@ Aplikasi ini dikembangkan dengan kolaborasi dan dedikasi penuh oleh tim **Astra 
 
 ---
 
-## 🛠️ Tumpukan Teknologi (*Tech Stack*)
+## Tumpukan Teknologi (*Tech Stack*)
 
 * **Bahasa Pemrograman:** Kotlin 2.0+
 * **Antarmuka (UI):** Jetpack Compose dengan Material Design 3
