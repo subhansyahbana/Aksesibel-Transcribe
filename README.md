@@ -16,7 +16,7 @@ Lebih dari sekadar alat ringkasan biasa, **Aksesibel Transcribe** dibangun denga
 
 ---
 
-## ✨ Fitur Unggulan
+## Fitur Unggulan
 
 ### 1. Transkripsi Rekaman Suara Cepat & Akurat
 * Mampu memproses audio rekaman wawancara, rapat, seminar, dan kuliah berdurasi singkat hingga durasi panjang.
@@ -68,7 +68,7 @@ Aplikasi ini dikembangkan dengan kolaborasi dan dedikasi penuh oleh tim **Astra 
 
 ---
 
-## 📱 Panduan Pemasangan (*Installation*)
+## Panduan Pemasangan (*Installation*)
 
 1. Unduh berkas installer APK terbaru:
 2. Buka berkas APK di ponsel Android Anda.
@@ -94,7 +94,7 @@ Aplikasi ini dikembangkan dengan kolaborasi dan dedikasi penuh oleh tim **Astra 
 
 ---
 
-## 📄 Lisensi
+## Lisensi
 
 Hak Cipta © 2026 **Astra Tek**. Seluruh hak cipta dilindungi undang-undang.
 Dikembangkan khusus untuk inovasi aksesibilitas dan inklusi teknologi digital.
